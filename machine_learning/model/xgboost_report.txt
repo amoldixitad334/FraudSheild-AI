@@ -1,0 +1,15 @@
+XGBOOST EVALUATION
+
+CONFUSION MATRIX
+[[56838    26]
+ [   12    86]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+     Genuine     0.9998    0.9995    0.9997     56864
+       Fraud     0.7679    0.8776    0.8190        98
+
+    accuracy                         0.9993     56962
+   macro avg     0.8838    0.9385    0.9094     56962
+weighted avg     0.9994    0.9993    0.9994     56962
