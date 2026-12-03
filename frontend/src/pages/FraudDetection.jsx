@@ -9,7 +9,6 @@ import {
     Brain
 } from "lucide-react";
 
-import ShapChart from "../components/ShapChart";
 
 function FraudDetection() {
 
