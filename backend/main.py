@@ -57,7 +57,8 @@ def health_check():
         db.execute(text("SELECT 1"))
         database_connected = True
 
-    except Exception:
+    except Exception as e:
+        print("DATABASE CONNECTION ERROR:", repr(e))
         database_connected = False
 
     finally:
