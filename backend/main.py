@@ -15,9 +15,13 @@ from backend.models import TransactionHistory
 app = FastAPI(
     title="FraudShield AI",
     description="Intelligent Financial Transaction Fraud Detection System",
-    version="1.0.0"
+    version="1.0.0",
+    telemetry={
+        "tracing": False,
+        "metrics": False,
+        "logs": False
+    }
 )
-
 # CORS Configuration
 app.add_middleware(
     CORSMiddleware,
